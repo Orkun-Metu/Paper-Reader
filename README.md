@@ -1,4 +1,4 @@
-# Paper Reader 1.0.1
+# Paper Reader 1.0.2
 
 Select a passage in a browser, a document or a PDF. Translate it into Turkish, ask a question or summarize the selection. Open a local PDF for a full paper summary. Read a draft as it arrives and follow the final answer's page links to check the evidence.
 
@@ -6,11 +6,11 @@ Select a passage in a browser, a document or a PDF. Translate it into Turkish, a
 
 | Download | Supported desktop | Size | Verify |
 | :--- | :--- | ---: | :--- |
-| [**Windows setup**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v1.0.1/PaperReader-1.0.1-Windows-Setup.exe) | Windows 10 (1803+) or 11 · x64 | 340 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v1.0.1/PaperReader-1.0.1-Windows-Setup.exe.sha256) |
-| [**macOS disk image**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v1.0.1/PaperReader-1.0.1-macOS.dmg) | macOS 15 or newer · Apple silicon | 309 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v1.0.1/PaperReader-1.0.1-macOS.dmg.sha256) |
-| [**Linux archive**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v1.0.1/PaperReader-1.0.1-Linux.tar.gz) | Linux · x86-64 · graphical desktop | 372 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v1.0.1/PaperReader-1.0.1-Linux.tar.gz.sha256) |
+| [**Windows setup**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v1.0.2/PaperReader-1.0.2-Windows-Setup.exe) | Windows 10 (1803+) or 11 · x64 | 340 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v1.0.2/PaperReader-1.0.2-Windows-Setup.exe.sha256) |
+| [**macOS disk image**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v1.0.2/PaperReader-1.0.2-macOS.dmg) | macOS 15 or newer · Apple silicon | 308 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v1.0.2/PaperReader-1.0.2-macOS.dmg.sha256) |
+| [**Linux archive**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v1.0.2/PaperReader-1.0.2-Linux.tar.gz) | Linux · x86-64 · graphical desktop | 372 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v1.0.2/PaperReader-1.0.2-Linux.tar.gz.sha256) |
 
-[All release files](https://github.com/Orkun-Metu/Paper-Reader/releases/tag/v1.0.1) · [Installation](#installation) · [First paper](#first-paper)
+[All release files](https://github.com/Orkun-Metu/Paper-Reader/releases/tag/v1.0.2) · [Installation](#installation) · [First paper](#first-paper)
 
 ## Installation
 
@@ -28,7 +28,15 @@ Use the application downloads above. GitHub's automatically generated source arc
 2. For local summaries and answers, select **Install or use Qwen** during Windows setup or on first launch on macOS and Linux. To add it later, use **Settings → Install Qwen**. Paper Reader suggests a model for your hardware and checks for an existing installation. If needed it downloads Ollama and the selected model. Allow several GB of free space and an internet connection for initial setup. Local generation speed and graphics acceleration depend on the computer and model.
 3. Ask **“bunu özetler misin?”** or **“Summarize this paper”**. Review the objective, methods, findings, limitations and conclusion. Click the page links to compare statements with their sources. Scans may need text recognition. AI summaries and translations may contain mistakes.
 
-The offline English to Turkish translator and 5,033-entry technical glossary are included. You can import a compatible Metalurjik glossary PDF locally if you have a copy. Imported entries stay on that computer. Cloud connections are optional. When enabled and approved, questions and relevant excerpts may go to the chosen provider.
+The offline English to Turkish translator is included. Cloud connections are optional. When enabled and approved, questions and relevant excerpts may go to the chosen provider.
+
+### Technical glossary
+
+The 5,033 built-in English–Turkish terms work offline. On first launch the app automatically obtains the original [Demir Çelik Sözlüğü (English–Turkish Technical Dictionary) from Metalurjik](https://www.metalurjik.com/ingilizce-turkce-teknik-sozluk) and verifies its SHA-256 before processing the 71 pages locally. Your papers, selected text and questions are never sent to Metalurjik.
+
+The combined glossary indexes 8,568 terms and aliases. All 3,957 Metalurjik entries are searchable with source page numbers. The reader normalizes spelling and keeps ambiguous entries available for lookup. Open **Glossary** to compare usage and original definitions. Paper Reader and Review Research Studio share the same local supplement.
+
+The dictionary downloads only once per user account on this computer. After a successful import, both apps load the saved terms without contacting Metalurjik. If the first download fails or the saved file is missing or invalid, the apps use the built-in terms and retry on the next launch. **Retry download** and manual PDF import are also available in Glossary. Set PAPER_READER_OFFLINE=1 before launch to skip the glossary download. The Metalurjik PDF and its extracted entries are not redistributed in the installers.
 
 ## Use selected text in other apps
 
