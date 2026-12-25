@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Paper Reader</title>
+  <defs>
+    <linearGradient id="navy" x2="0" y2="1">
+      <stop stop-color="#193e5f"/>
+      <stop offset="1" stop-color="#0c2238"/>
+    </linearGradient>
+    <linearGradient id="cover" x2="0" y2="1">
+      <stop stop-color="#69e7d2"/>
+      <stop offset="1" stop-color="#29b9b1"/>
+    </linearGradient>
+    <linearGradient id="left">
+      <stop stop-color="#f6fffe"/>
+      <stop offset=".66" stop-color="#d4f7f4"/>
+      <stop offset="1" stop-color="#91dcd9"/>
+    </linearGradient>
+    <linearGradient id="right">
+      <stop stop-color="#c6edec"/>
+      <stop offset=".38" stop-color="#f7fffd"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="gold" x2="0" y2="1">
+      <stop stop-color="#ffcf51"/>
+      <stop offset="1" stop-color="#ff9929"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="58" fill="url(#navy)"/>
+  <path fill="url(#cover)" d="M24 86Q24 80 30 80H226Q232 80 232 86V190Q232 197 225 197C192 193 163 196 135 211Q128 215 121 211C93 196 64 193 31 197Q24 197 24 190Z"/>
+  <path fill="#11354c" d="M35 70H221V181Q221 187 215 186C183 182 156 186 128 203C100 186 73 182 41 186Q35 187 35 181Z"/>
+  <path fill="url(#left)" d="M44 58Q44 53 49 52C77 47 104 55 124 70V190C102 177 77 173 49 176Q44 177 44 171Z"/>
+  <path fill="url(#right)" d="M212 58Q212 53 207 52C179 47 152 55 132 70V190C154 177 179 173 207 176Q212 177 212 171Z"/>
+  <path fill="url(#gold)" d="M161 54Q177 49 192 51V127L176.5 115L161 130Z"/>
+</svg>
