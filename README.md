@@ -1,16 +1,16 @@
-# Paper Reader 1.0.0
+# Paper Reader 1.0.1
 
-Open a PDF, translate a selection from English to Turkish and ask a question about the paper. Read a draft as it arrives and follow the final answer's page links to check the evidence.
+Select a passage in a browser, a document or a PDF. Translate it into Turkish, ask a question or summarize the selection. Open a local PDF for a full paper summary. Read a draft as it arrives and follow the final answer's page links to check the evidence.
 
 ## Download
 
 | Download | Supported desktop | Size | Verify |
 | :--- | :--- | ---: | :--- |
-| [**Windows setup**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v1.0.0/PaperReader-1.0.0-Windows-Setup.exe) | Windows 10 (1803+) or 11 · x64 | 340 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v1.0.0/PaperReader-1.0.0-Windows-Setup.exe.sha256) |
-| [**macOS disk image**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v1.0.0/PaperReader-1.0.0-macOS.dmg) | macOS 15 or newer · Apple silicon | 308 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v1.0.0/PaperReader-1.0.0-macOS.dmg.sha256) |
-| [**Linux archive**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v1.0.0/PaperReader-1.0.0-Linux.tar.gz) | Linux · x86-64 · graphical desktop | 371 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v1.0.0/PaperReader-1.0.0-Linux.tar.gz.sha256) |
+| [**Windows setup**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v1.0.1/PaperReader-1.0.1-Windows-Setup.exe) | Windows 10 (1803+) or 11 · x64 | 340 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v1.0.1/PaperReader-1.0.1-Windows-Setup.exe.sha256) |
+| [**macOS disk image**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v1.0.1/PaperReader-1.0.1-macOS.dmg) | macOS 15 or newer · Apple silicon | 309 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v1.0.1/PaperReader-1.0.1-macOS.dmg.sha256) |
+| [**Linux archive**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v1.0.1/PaperReader-1.0.1-Linux.tar.gz) | Linux · x86-64 · graphical desktop | 372 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v1.0.1/PaperReader-1.0.1-Linux.tar.gz.sha256) |
 
-[All release files](https://github.com/Orkun-Metu/Paper-Reader/releases/tag/v1.0.0) · [Installation](#installation) · [First paper](#first-paper)
+[All release files](https://github.com/Orkun-Metu/Paper-Reader/releases/tag/v1.0.1) · [Installation](#installation) · [First paper](#first-paper)
 
 ## Installation
 
@@ -25,13 +25,19 @@ Use the application downloads above. GitHub's automatically generated source arc
 ## First paper
 
 1. Choose a PDF from the **File** menu. Select a passage for translation or use the chat panel to ask about the paper.
-2. For local summaries, install [Ollama](https://ollama.com/download) and a compatible chat model separately. Choose a model in the reader. Local generation speed and graphics acceleration depend on the computer and model.
+2. For local summaries and answers, select **Install or use Qwen** during Windows setup or on first launch on macOS and Linux. To add it later, use **Settings → Install Qwen**. Paper Reader suggests a model for your hardware and checks for an existing installation. If needed it downloads Ollama and the selected model. Allow several GB of free space and an internet connection for initial setup. Local generation speed and graphics acceleration depend on the computer and model.
 3. Ask **“bunu özetler misin?”** or **“Summarize this paper”**. Review the objective, methods, findings, limitations and conclusion. Click the page links to compare statements with their sources. Scans may need text recognition. AI summaries and translations may contain mistakes.
 
 The offline English to Turkish translator and 5,033-entry technical glossary are included. You can import a compatible Metalurjik glossary PDF locally if you have a copy. Imported entries stay on that computer. Cloud connections are optional. When enabled and approved, questions and relevant excerpts may go to the chosen provider.
 
-## Windows selection assistant
+## Use selected text in other apps
 
-Select text in a PDF viewer and press **Ctrl+Alt+Q**. The assistant can translate, explain a selection or summarize a linked PDF. If the document is not detected, choose it from the assistant. Change the shortcut, model and startup preference in Settings from the tray icon. The global shortcut and tray assistant are Windows features.
+Select text in a web article, comment, note or document and press **Ctrl+Alt+Q**. The selection assistant opens with offline Turkish translation. Choose **Explain selection**, **Summarize text**, or ask a question. **Summarize PDF** applies to an attached PDF. Choose the PDF manually when it cannot be detected.
 
-The shortcut may copy the selection through the system clipboard. Clipboard history may retain it. By default the assistant checks the foreground viewer title to prepare a local model when a PDF opens. This can be turned off in Settings.
+- **Windows** · Keep the tray helper running. Change the shortcut or sign-in preference in Settings. The shortcut supports keyboard or mouse combinations.
+- **macOS** · Keep Paper Reader open or minimized. Use **Control+Option+Q** and allow Accessibility access when prompted. You can change the key combination in Settings.
+- **Linux** · Keep Paper Reader open or minimized. X11 uses the primary selection. On Wayland, approve the shortcut assigned by the desktop portal. Automatic capture depends on the desktop and its primary selection support. The wl-clipboard utility can help when available.
+
+Protected fields and apps that restrict copying can prevent capture. Open **Selection assistant** and paste text manually if needed. On Windows and macOS, the shortcut can use the system clipboard. Other clipboard tools may retain copies. Windows can check the foreground viewer title to prepare the local model for a PDF. Disable this in Settings if desired.
+
+**Memory use** · Text-only selections start with the offline translator. Qwen can check technical terms on demand. PDF preloading is skipped when little memory is available. The default idle timeout is 300 seconds. Set **Keep model loaded** to 0 to skip preloading and release the model after each use.
