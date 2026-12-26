@@ -1,36 +1,38 @@
 <img src="Reader.svg" width="84" alt="Paper Reader">
 
-# Paper Reader 2.1.1
+# Paper Reader
 
-A PDF reader with chat, translation and text recognition for papers. Version 2 is rewritten in C++ and opens quickly with little memory. It has tabs, a thin toolbar, panels that fold away, highlights, notes, shapes and searchable scans. The menus are in Turkish. Choose English under **Yardım → Ayarlar → Program dili**.
+A PDF reader with chat, translation and text recognition for papers. Version 2 is rewritten in C++ and opens quickly with little memory. It has tabs, a thin toolbar, panels that fold away, highlights, notes, shapes and searchable scans. Choose English or Turkish during setup. You can change the interface language under **Help → Settings** or **Yardım → Ayarlar → Program dili**.
 
-**New in 2.1.1** · Guided setup returns on Windows, macOS and Linux. Choose a recommended Qwen model, change OCR preferences and add optional API keys. You can reopen the wizard from **Yardım → Kurulum sihirbazı** (Help → Setup wizard).
+**Latest version · 2.1.2**
+
+The setup wizard is available on Windows, macOS and Linux. Choose a recommended Qwen model, change OCR preferences and add optional API keys. You can reopen the wizard from **Yardım → Kurulum sihirbazı** (Help → Setup wizard).
 
 ## Download
 
 | Download | Supported desktop | Size | Verify |
 | :--- | :--- | ---: | :--- |
-| [**Windows setup**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.1/PaperReader-2.1.1-Windows-Setup.exe) | Windows 10 (1809+) or 11 · x64 | 308 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.1/PaperReader-2.1.1-Windows-Setup.exe.sha256) |
-| [**macOS disk image**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.1/PaperReader-2.1.1-macOS.dmg) | macOS 15 or newer · Apple silicon | 328 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.1/PaperReader-2.1.1-macOS.dmg.sha256) |
-| [**Linux package**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.1/PaperReader-2.1.1-Linux.deb) | Ubuntu 22.04 or newer and similar · x86-64 | 355 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.1/PaperReader-2.1.1-Linux.deb.sha256) |
-| [**Linux archive**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.1/PaperReader-2.1.1-Linux.tar.gz) | Other Linux desktops · x86-64 · glibc 2.35+ | 396 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.1/PaperReader-2.1.1-Linux.tar.gz.sha256) |
+| [**Windows setup**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.2/PaperReader-2.1.2-Windows-Setup.exe) | Windows 10 (1809+) or 11 · x64 | 308 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.2/PaperReader-2.1.2-Windows-Setup.exe.sha256) |
+| [**macOS disk image**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.2/PaperReader-2.1.2-macOS.dmg) | macOS 15 or newer · Apple silicon | 328 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.2/PaperReader-2.1.2-macOS.dmg.sha256) |
+| [**Linux package**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.2/PaperReader-2.1.2-Linux.deb) | Ubuntu 22.04 or newer and similar · x86-64 | 355 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.2/PaperReader-2.1.2-Linux.deb.sha256) |
+| [**Linux archive**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.2/PaperReader-2.1.2-Linux.tar.gz) | Other Linux desktops · x86-64 · glibc 2.35+ | 396 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.2/PaperReader-2.1.2-Linux.tar.gz.sha256) |
 
-[All release files](https://github.com/Orkun-Metu/Paper-Reader/releases/tag/v2.1.1) · [Installation](#installation) · [First paper](#first-paper) · [Uninstall](#uninstall-paper-reader)
+[All release files](https://github.com/Orkun-Metu/Paper-Reader/releases/tag/v2.1.2) · [Installation](#installation) · [First paper](#first-paper) · [Uninstall](#uninstall-paper-reader)
 
 ## Installation
 
-- **Windows** · Run the setup file. Choose an empty folder or keep the existing installation location. The installer copies the application and opens the setup wizard. Close Paper Reader 2 before installing. Updates keep your existing folder.
-- **macOS** · Open the disk image and drag Paper Reader 2 into Applications. Open the app to choose components.
-- **Linux** · The .deb installs to /opt/paper-reader-2. For a custom location, extract the .tar.gz into a folder of your choice and open *paper-reader*. Keep the accompanying folders together.
+- **Windows** · Run the setup file and choose **English** or **Türkçe**. Choose an empty folder or keep the existing installation location. The installer copies the application and opens the setup wizard. Close Paper Reader before installing. Updates keep your existing folder.
+- **macOS** · Open the disk image and drag Paper Reader into Applications. Open the app to choose components. If you used a numbered app bundle, quit that copy first and update the Dock shortcut after installation.
+- **Linux** · The .deb installs to /opt/paper-reader-2. For a custom location, extract the .tar.gz into a folder of your choice and open *paper-reader*. Keep the accompanying folders together. The archive requires your system’s OpenGL runtime (libOpenGL.so.0). The Debian package requests libopengl0 automatically.
 
 ### Guided setup
 
-1. Open Paper Reader from the app icon. If you opened a PDF directly, select **Help → Setup wizard**. Choose **Full** for Qwen and automatic OCR, or **Custom** to choose them separately. Reading, annotation, OCR tools and offline English-to-Turkish translation come with every package.
+1. Open Paper Reader from the app icon. On a fresh Mac or Linux installation, choose **English** or **Türkçe** on first launch. On Windows, the wizard uses the language you selected at the start of installation. If you opened a PDF directly, select **Help → Setup wizard**. Choose **Full** for Qwen and automatic OCR, or **Custom** to choose them separately. Reading, annotation, OCR tools and offline English-to-Turkish translation come with every package.
 2. The wizard detects memory and recommends one Qwen model. Pick another size if needed. The wizard downloads only the selected model, plus Ollama if required. Skip Qwen to keep using your existing models.
 3. OpenAlex and cloud API keys are optional. The reader keeps them in memory for the current session. Google Translate is a separate option. When enabled, selected translation text and local answers requiring translation may be sent to Google.
 4. Review the choices before starting the model download. For setup later, select **Yardım → Kurulum sihirbazı**. Change the interface language in **Yardım → Ayarlar → Program dili**.
 
-**Türkçe** · Windows kurulumunda boş bir klasör seçin. macOS’ta uygulamayı Applications klasörüne kopyalayın. Linux’ta özel konum için arşivi istediğiniz klasöre çıkarın. **Yardım → Kurulum sihirbazı** bölümünden bileşenleri seçin. Qwen ve API anahtarları isteğe bağlıdır.
+**Türkçe** · Windows kurulumunda önce dili, ardından klasörü seçin. Mac ve Linux’ta ilk kurulum için uygulamayı simgesinden açarak dil seçin. macOS’ta uygulamayı Applications klasörüne kopyalayın. Linux’ta özel konum için arşivi istediğiniz klasöre çıkarın. **Yardım → Kurulum sihirbazı** bölümünden bileşenleri seçin. Qwen ve API anahtarları isteğe bağlıdır. Sohbetin sağ altındaki model menüsünden **ChatGPT’yi bağla** düğmesine basın. Bir model seçip **Kullan** düğmesine basın. ChatGPT hesabıyla giriş için API anahtarı gerekmez. Metin gönderilmeden önce onayınız istenir.
 
 No verified publisher signature is provided. Your operating system may warn before opening a package. Check that you trust the download source and compare its SHA-256 checksum before installation.
 
@@ -38,7 +40,7 @@ Use the application downloads above. GitHub's automatically generated source arc
 
 ## Updating
 
-In Paper Reader 2, choose **Yardım → Güncelleme** (Help → Update). The app checks for a release when you ask. If you use the in-app updater, open **Yardım → Kurulum sihirbazı** after the update to review your settings.
+Updates keep your language preference. In Paper Reader, choose **Yardım → Güncelleme** (Help → Update). The app checks for a release when you ask. If you use the in-app updater, open **Yardım → Kurulum sihirbazı** after the update to review your settings.
 
 ## First paper
 
@@ -46,7 +48,7 @@ In Paper Reader 2, choose **Yardım → Güncelleme** (Help → Update). The app
 2. For local summaries and answers, choose **Qwen kur…** (Install Qwen) in the settings. Paper Reader suggests a model for your hardware and checks for an existing installation. If needed it downloads Ollama and the selected model. Allow several GB of free space.
 3. Ask **“bunu özetler misin?”** or **“Summarize this paper”**. Click the page links to compare statements with their sources. AI summaries and translations may contain mistakes.
 
-The offline English to Turkish translator is included. Cloud connections are optional. When enabled and approved, questions and relevant excerpts may go to the chosen provider.
+The offline English to Turkish translator is included. For **ChatGPT · Enhanced**, open the model menu at the bottom right of chat and select **Connect ChatGPT**. Choose a model and click **Use**. No API key is required. Account limits apply. Cloud connections are optional. When enabled and approved, questions and relevant excerpts may go to the chosen provider.
 
 ### Technical glossary
 
@@ -70,8 +72,8 @@ Protected fields and apps that restrict copying can prevent capture. Open **Sele
 
 Save your work and quit Paper Reader first. Your papers, settings, shared technical glossary and Ollama models stay on your computer.
 
-- **Windows** · Right-click the open-book icon in the notification area and choose **Çıkış** (Exit). In **Settings → Apps → Installed apps**, find **Paper Reader 2** and choose **Uninstall**.
-- **macOS** · Move Paper Reader 2 from Applications to the Trash in Finder.
+- **Windows** · Right-click the open-book icon in the notification area and choose **Çıkış** (Exit). In **Settings → Apps → Installed apps**, find **Paper Reader** and choose **Uninstall**.
+- **macOS** · Move Paper Reader from Applications to the Trash in Finder.
 - **Linux** · Remove the package *paper-reader-2* with your software installer, or delete the extracted folder.
 
 **Memory use** · The offline translator can run without Qwen. Qwen can check technical terms on demand. PDF preloading is skipped when little memory is available. The default idle timeout is 300 seconds. Set **Keep model loaded** to 0 to skip preloading and release the model after each use.
