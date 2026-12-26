@@ -4,7 +4,7 @@
 
 A PDF reader with chat, translation and text recognition for papers. Version 2 is rewritten in C++ and opens quickly with little memory. It has tabs, a thin toolbar, panels that fold away, highlights, notes, shapes and searchable scans. Choose English or Turkish during setup. You can change the interface language under **Help → Settings** or **Yardım → Ayarlar → Program dili**.
 
-**Latest version · 2.1.3**
+**Windows · 2.1.4**  |  **macOS and Linux · 2.1.3**
 
 Select a provider once, then choose the connection and model. For ChatGPT, the reasoning list shows only levels supported by that model. The chat button displays your selection.
 
@@ -14,12 +14,12 @@ The setup wizard is available on Windows, macOS and Linux. Choose a recommended 
 
 | Download | Supported desktop | Size | Verify |
 | :--- | :--- | ---: | :--- |
-| [**Windows setup**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.3/PaperReader-2.1.3-Windows-Setup.exe) | Windows 10 (1809+) or 11 · x64 | 308 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.3/PaperReader-2.1.3-Windows-Setup.exe.sha256) |
-| [**macOS disk image**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.3/PaperReader-2.1.3-macOS.dmg) | macOS 15 or newer · Apple silicon | 328 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.3/PaperReader-2.1.3-macOS.dmg.sha256) |
-| [**Linux package**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.3/PaperReader-2.1.3-Linux.deb) | Ubuntu 22.04 or newer and similar · x86-64 | 355 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.3/PaperReader-2.1.3-Linux.deb.sha256) |
-| [**Linux archive**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.3/PaperReader-2.1.3-Linux.tar.gz) | Other Linux desktops · x86-64 · glibc 2.35+ | 396 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.3/PaperReader-2.1.3-Linux.tar.gz.sha256) |
+| [**Windows setup · 2.1.4**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.4/PaperReader-2.1.4-Windows-Setup.exe) | Windows 10 (1809+) or 11 · x64 | 309 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.4/PaperReader-2.1.4-Windows-Setup.exe.sha256) |
+| [**macOS disk image · 2.1.3**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.3/PaperReader-2.1.3-macOS.dmg) | macOS 15 or newer · Apple silicon | 328 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.3/PaperReader-2.1.3-macOS.dmg.sha256) |
+| [**Linux package · 2.1.3**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.3/PaperReader-2.1.3-Linux.deb) | Ubuntu 22.04 or newer and similar · x86-64 | 355 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.3/PaperReader-2.1.3-Linux.deb.sha256) |
+| [**Linux archive · 2.1.3**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.3/PaperReader-2.1.3-Linux.tar.gz) | Other Linux desktops · x86-64 · glibc 2.35+ | 396 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.3/PaperReader-2.1.3-Linux.tar.gz.sha256) |
 
-[All release files](https://github.com/Orkun-Metu/Paper-Reader/releases/tag/v2.1.3) · [Installation](#installation) · [First paper](#first-paper) · [Uninstall](#uninstall-paper-reader)
+[Windows release](https://github.com/Orkun-Metu/Paper-Reader/releases/tag/v2.1.4) · [macOS and Linux release](https://github.com/Orkun-Metu/Paper-Reader/releases/tag/v2.1.3) · [Installation](#installation) · [First paper](#first-paper) · [Uninstall](#uninstall-paper-reader)
 
 ## Installation
 
@@ -33,6 +33,7 @@ The setup wizard is available on Windows, macOS and Linux. Choose a recommended 
 2. The wizard detects memory and recommends one Qwen model. Pick another size if needed. The wizard downloads only the selected model, plus Ollama if required. Skip Qwen to keep using your existing models.
 3. OpenAlex and cloud API keys are optional. The reader keeps them in memory for the current session. Google Translate is a separate option. When enabled, selected translation text and local answers requiring translation may be sent to Google.
 4. Review the choices before starting the model download. For setup later, select **Yardım → Kurulum sihirbazı**. Change the interface language in **Yardım → Ayarlar → Program dili**.
+5. On **Windows 2.1.4**, select **Start the guided tour** below **Open Paper Reader** and click **Finish**. Replay it from **Help → Guided tour**.
 
 **Türkçe** · Windows kurulumunda önce dili, ardından klasörü seçin. Mac ve Linux’ta ilk kurulum için uygulamayı simgesinden açarak dil seçin. macOS’ta uygulamayı Applications klasörüne kopyalayın. Linux’ta özel konum için arşivi istediğiniz klasöre çıkarın. **Yardım → Kurulum sihirbazı** bölümünden bileşenleri seçin. Qwen ve API anahtarları isteğe bağlıdır. Sohbetin sağ altındaki model menüsünden **ChatGPT → ChatGPT hesabı → Hesabı bağla** yolunu izleyin. Modeli ve akıl yürütme düzeyini seçip **Kullan** düğmesine basın. ChatGPT hesabıyla giriş için API anahtarı gerekmez. Metin gönderilmeden önce onayınız istenir.
 
@@ -40,7 +41,19 @@ No verified publisher signature is provided. Your operating system may warn befo
 
 Use the application downloads above. GitHub's automatically generated source archives on the download page contain the page files only.
 
+### Guided tour · Windows 2.1.4
+
+The tour includes a practice PDF and a local web page. You can skip steps and come back later.
+
+1. Open the sample PDF and insert a question. Select a model and press **Send**. Open a numbered citation to check the answer.
+2. Open the example in Chrome or your default browser. Select the highlighted paragraph and press **Ctrl + right-click**. The assistant translates it into Turkish. If you previously chose a shortcut, use the one displayed in the tour.
+3. In the assistant, choose **Summarize page** or **Summarize document**. Review the full text and fill in any missing passages before confirming. Use an AI model for a summary or **Source excerpts only** for original passages.
+
+**Uygulamalı tur** · Windows 2.1.4 kurulumunun sonunda **Paper Reader’ı aç** seçeneğinin altındaki **Uygulamalı turu başlat** kutusunu işaretleyip **Bitir**’e basın. Güncellemeden sonra **Yardım → Uygulamalı tur** menüsünü kullanabilirsiniz. Örnek PDF’de soru sorun ve kaynağı açın. Tarayıcıda renkli paragrafı seçip **Ctrl + sağ tık** ile çevirin. **Sayfayı özetle** veya **Belgeyi özetle** ile önizlemeyi kontrol edip **Özetle**’ye basın. Sadece alıntıları görmek isterseniz **Yalnızca kaynak alıntıları** modunu seçin.
+
 ## Updating
+
+The Windows release is 2.1.4. On macOS and Linux, use the 2.1.3 links above. The in-app updater may report that the newer Windows release has no package for your platform.
 
 Updates keep your language preference. In Paper Reader, choose **Yardım → Güncelleme** (Help → Update). The app checks for a release when you ask. If you use the in-app updater, open **Yardım → Kurulum sihirbazı** after the update to review your settings.
 
@@ -62,7 +75,7 @@ The dictionary downloads only once per user account on this computer. After a su
 
 ## Use selected text in other apps
 
-Select text in a web article, comment, note or document and press **Ctrl+Alt+Q**. The selection assistant translates into Turkish. If **Önce Google** (Google first) is on, it sends the selection to Google and falls back to offline translation when unavailable. Turn this option off before selecting confidential text. Choose **Explain selection**, **Summarize text**, or ask a question. **Summarize PDF** applies to an attached PDF. Choose the PDF manually when it cannot be detected.
+Select text in a web article, comment, note or document and use **Ctrl + right-click** on a fresh Windows 2.1.4 installation. On macOS and Linux 2.1.3 the default is **Ctrl+Alt+Q**. Existing shortcuts are preserved. The selection assistant translates into Turkish. If **Önce Google** (Google first) is on, it sends the selection to Google and falls back to offline translation when unavailable. Turn this option off before selecting confidential text. Choose **Explain selection**, **Summarize selection** (Windows 2.1.4) or **Summarize text** (2.1.3), or ask a question. **Summarize PDF** applies to an attached PDF. Choose the PDF manually when it cannot be detected.
 
 - **Windows** · Keep the tray helper running. Change the shortcut or sign-in preference in Settings. The shortcut supports keyboard or mouse combinations.
 - **macOS** · Keep Paper Reader open or minimized. Use **Control+Option+Q** and allow Accessibility access when prompted. You can change the key combination in Settings.
