@@ -4,7 +4,9 @@
 
 A PDF reader with chat, translation and text recognition for papers. Version 2 is rewritten in C++ and opens quickly with little memory. It has tabs, a thin toolbar, panels that fold away, highlights, notes, shapes and searchable scans. Choose English or Turkish during setup. You can change the interface language under **Help → Settings** or **Yardım → Ayarlar → Program dili**.
 
-**Latest version · 2.1.2**
+**Latest version · 2.1.3**
+
+Select a provider once, then choose the connection and model. For ChatGPT, the reasoning list shows only levels supported by that model. The chat button displays your selection.
 
 The setup wizard is available on Windows, macOS and Linux. Choose a recommended Qwen model, change OCR preferences and add optional API keys. You can reopen the wizard from **Yardım → Kurulum sihirbazı** (Help → Setup wizard).
 
@@ -12,12 +14,12 @@ The setup wizard is available on Windows, macOS and Linux. Choose a recommended 
 
 | Download | Supported desktop | Size | Verify |
 | :--- | :--- | ---: | :--- |
-| [**Windows setup**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.2/PaperReader-2.1.2-Windows-Setup.exe) | Windows 10 (1809+) or 11 · x64 | 308 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.2/PaperReader-2.1.2-Windows-Setup.exe.sha256) |
-| [**macOS disk image**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.2/PaperReader-2.1.2-macOS.dmg) | macOS 15 or newer · Apple silicon | 328 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.2/PaperReader-2.1.2-macOS.dmg.sha256) |
-| [**Linux package**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.2/PaperReader-2.1.2-Linux.deb) | Ubuntu 22.04 or newer and similar · x86-64 | 355 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.2/PaperReader-2.1.2-Linux.deb.sha256) |
-| [**Linux archive**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.2/PaperReader-2.1.2-Linux.tar.gz) | Other Linux desktops · x86-64 · glibc 2.35+ | 396 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.2/PaperReader-2.1.2-Linux.tar.gz.sha256) |
+| [**Windows setup**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.3/PaperReader-2.1.3-Windows-Setup.exe) | Windows 10 (1809+) or 11 · x64 | 308 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.3/PaperReader-2.1.3-Windows-Setup.exe.sha256) |
+| [**macOS disk image**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.3/PaperReader-2.1.3-macOS.dmg) | macOS 15 or newer · Apple silicon | 328 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.3/PaperReader-2.1.3-macOS.dmg.sha256) |
+| [**Linux package**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.3/PaperReader-2.1.3-Linux.deb) | Ubuntu 22.04 or newer and similar · x86-64 | 355 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.3/PaperReader-2.1.3-Linux.deb.sha256) |
+| [**Linux archive**](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.3/PaperReader-2.1.3-Linux.tar.gz) | Other Linux desktops · x86-64 · glibc 2.35+ | 396 MB | [SHA-256](https://github.com/Orkun-Metu/Paper-Reader/releases/download/v2.1.3/PaperReader-2.1.3-Linux.tar.gz.sha256) |
 
-[All release files](https://github.com/Orkun-Metu/Paper-Reader/releases/tag/v2.1.2) · [Installation](#installation) · [First paper](#first-paper) · [Uninstall](#uninstall-paper-reader)
+[All release files](https://github.com/Orkun-Metu/Paper-Reader/releases/tag/v2.1.3) · [Installation](#installation) · [First paper](#first-paper) · [Uninstall](#uninstall-paper-reader)
 
 ## Installation
 
@@ -32,7 +34,7 @@ The setup wizard is available on Windows, macOS and Linux. Choose a recommended 
 3. OpenAlex and cloud API keys are optional. The reader keeps them in memory for the current session. Google Translate is a separate option. When enabled, selected translation text and local answers requiring translation may be sent to Google.
 4. Review the choices before starting the model download. For setup later, select **Yardım → Kurulum sihirbazı**. Change the interface language in **Yardım → Ayarlar → Program dili**.
 
-**Türkçe** · Windows kurulumunda önce dili, ardından klasörü seçin. Mac ve Linux’ta ilk kurulum için uygulamayı simgesinden açarak dil seçin. macOS’ta uygulamayı Applications klasörüne kopyalayın. Linux’ta özel konum için arşivi istediğiniz klasöre çıkarın. **Yardım → Kurulum sihirbazı** bölümünden bileşenleri seçin. Qwen ve API anahtarları isteğe bağlıdır. Sohbetin sağ altındaki model menüsünden **ChatGPT’yi bağla** düğmesine basın. Bir model seçip **Kullan** düğmesine basın. ChatGPT hesabıyla giriş için API anahtarı gerekmez. Metin gönderilmeden önce onayınız istenir.
+**Türkçe** · Windows kurulumunda önce dili, ardından klasörü seçin. Mac ve Linux’ta ilk kurulum için uygulamayı simgesinden açarak dil seçin. macOS’ta uygulamayı Applications klasörüne kopyalayın. Linux’ta özel konum için arşivi istediğiniz klasöre çıkarın. **Yardım → Kurulum sihirbazı** bölümünden bileşenleri seçin. Qwen ve API anahtarları isteğe bağlıdır. Sohbetin sağ altındaki model menüsünden **ChatGPT → ChatGPT hesabı → Hesabı bağla** yolunu izleyin. Modeli ve akıl yürütme düzeyini seçip **Kullan** düğmesine basın. ChatGPT hesabıyla giriş için API anahtarı gerekmez. Metin gönderilmeden önce onayınız istenir.
 
 No verified publisher signature is provided. Your operating system may warn before opening a package. Check that you trust the download source and compare its SHA-256 checksum before installation.
 
@@ -48,7 +50,7 @@ Updates keep your language preference. In Paper Reader, choose **Yardım → Gü
 2. For local summaries and answers, choose **Qwen kur…** (Install Qwen) in the settings. Paper Reader suggests a model for your hardware and checks for an existing installation. If needed it downloads Ollama and the selected model. Allow several GB of free space.
 3. Ask **“bunu özetler misin?”** or **“Summarize this paper”**. Click the page links to compare statements with their sources. AI summaries and translations may contain mistakes.
 
-The offline English to Turkish translator is included. For **ChatGPT · Enhanced**, open the model menu at the bottom right of chat and select **Connect ChatGPT**. Choose a model and click **Use**. No API key is required. Account limits apply. Cloud connections are optional. When enabled and approved, questions and relevant excerpts may go to the chosen provider.
+The offline English to Turkish translator is included. For **ChatGPT**, open the model menu at the bottom right of chat, choose **ChatGPT → ChatGPT account → Connect account**. Select a model and reasoning level, then click **Use**. No API key is required. Account limits apply. For Gemini with a Google account, install Antigravity. The OpenRouter option for Claude, Gemini or DeepSeek uses OpenRouter credits. A personal chat subscription does not cover those requests. Cloud connections are optional. When enabled and approved, questions and relevant excerpts may go to the chosen provider.
 
 ### Technical glossary
 
